@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW Inspired</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+    }
+
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: rgba(0,0,0,0.7);
+    }
+
+    header h1 {
+      color: #00aaff;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00aaff;
+    }
+
+    .hero {
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1617531653332-bd46c24f2068') no-repeat center/cover;
+      display: flex;
+      align-items: center;
+      padding: 50px;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero h2 {
+      font-size: 50px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #00aaff;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .cars {
+      padding: 60px 50px;
+      text-align: center;
+      background: #111;
+    }
+
+    .cars h2 {
+      margin-bottom: 40px;
+    }
+
+    .car-grid {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .car-card {
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+    }
+
+    .car-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>BMW</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Models</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Sheer Driving Pleasure</h2>
+    <p>Experience performance, luxury, and innovation.</p>
+    <a href="#" class="btn">Explore Models</a>
+  </div>
+</section>
+
+<section class="cars">
+  <h2>Our Models</h2>
+  <div class="car-grid">
+
+    <div class="car-card">
+      <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e">
+      <h3>BMW M4</h3>
+      <p>High-performance sports coupe.</p>
+    </div>
+
+    <div class="car-card">
+      <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6">
+      <h3>BMW i8</h3>
+      <p>Hybrid innovation with futuristic design.</p>
+    </div>
+
+    <div class="car-card">
+      <img src="https://images.unsplash.com/photo-1549924231-f129b911e442">
+      <h3>BMW X5</h3>
+      <p>Luxury SUV with power and comfort.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 BMW Inspired Website</p>
+</footer>
+
+</body>
+</html>

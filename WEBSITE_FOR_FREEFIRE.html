@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Fire Inspired</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0a0a0a;
+  color: white;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: rgba(0,0,0,0.8);
+  position: fixed;
+  width: 100%;
+  top: 0;
+}
+
+nav a {
+  color: white;
+  margin: 15px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1605902711622-cfb43c44367f') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 60px;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: orange;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  padding: 20px;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>FREE FIRE</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#characters">Characters</a>
+    <a href="#weapons">Weapons</a>
+    <a href="#download">Download</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div>
+    <h1>BATTLE. SURVIVE. WIN.</h1>
+    <p>Enter the ultimate survival shooter experience</p>
+    <button class="btn" onclick="scrollToDownload()">Download Now</button>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <h2>Game Features</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Battle Royale</h3>
+      <p>50 players fight to survive</p>
+    </div>
+    <div class="card">
+      <h3>Fast Matches</h3>
+      <p>10-minute intense gameplay</p>
+    </div>
+    <div class="card">
+      <h3>Squad Play</h3>
+      <p>Play with friends</p>
+    </div>
+  </div>
+</section>
+
+<!-- CHARACTERS -->
+<section id="characters">
+  <h2>Characters</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Alok</h3>
+      <p>Healing and speed boost</p>
+    </div>
+    <div class="card">
+      <h3>K</h3>
+      <p>EP master ability</p>
+    </div>
+    <div class="card">
+      <h3>Skyler</h3>
+      <p>Destroys gloo walls</p>
+    </div>
+  </div>
+</section>
+
+<!-- WEAPONS -->
+<section id="weapons">
+  <h2>Weapons</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>AK47</h3>
+      <p>High damage rifle</p>
+    </div>
+    <div class="card">
+      <h3>AWM</h3>
+      <p>Sniper one-shot kill</p>
+    </div>
+    <div class="card">
+      <h3>MP40</h3>
+      <p>Fast fire SMG</p>
+    </div>
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section id="download">
+  <h2>Download Now</h2>
+  <p>Available on Android & iOS</p>
+  <button class="btn" onclick="downloadGame()">Download</button>
+</section>
+
+<footer>
+  <p>© 2026 Free Fire Inspired Website</p>
+</footer>
+
+<script>
+function scrollToDownload() {
+  document.getElementById("download").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function downloadGame() {
+  alert("Redirecting to download...");
+}
+</script>
+
+</body>
+</html>
